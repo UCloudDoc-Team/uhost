@@ -51,7 +51,7 @@ CentOS Stream 持续交付面向 RHEL 后续版本的更新。迁移前，请充
 - **延长支持**：以安全更新为主，通常不再提供新功能；结束后不再提供常规安全更新。
 
 详细信息请参见 [Microsoft 官网](https://learn.microsoft.com/zh-cn/lifecycle/products/)。
-
+注：2026年12月起，UCloud将不再维护Windows Server 2008镜像，后续新增功能也不再支持该版本，建议使用Windows Server 2012及以上版本。
 ### Debian
 
 | 版本  | 常规支持结束时间 | 社区 LTS 结束时间 |
